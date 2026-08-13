@@ -1,0 +1,3 @@
+Pregunta breve
+Explica con tus palabras qué diferencia hay entre una variable declarada como int y un arreglo declarado como int[]. ¿En qué parte de la memoria vive el contenido de cada una?​
+Rta:La principal diferencia es que un variable int guarda solo un numero entero, mientras que un arreglo int[] puede guardar diferentes numeros enteros. En cuanto a la memoria una variable int usualmente guarda su valor directamente en la memoria de la variable, en cambio en un int[] la variable guarda una referencia al arreglo mientras que los valores de este se almacenan dentro del objeto arreglo en momeria usualmente en java este se llama heap. 
